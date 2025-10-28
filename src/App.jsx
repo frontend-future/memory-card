@@ -62,7 +62,7 @@ function App() {
     <div className='app-container'>
       <header className='game-header'>
         <div className='header-left'>
-          <h1 className='game-title'>Memory Card Game</h1>
+          <h1 className='game-title'>Pokemon Memory Card Game</h1>
           <p className='game-subtitle'>Test your memory!</p>
         </div>
         <div className='scoreboard'>
